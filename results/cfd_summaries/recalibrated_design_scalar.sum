@@ -1,0 +1,242 @@
+ *** CFD Summary File Output ***
+
+ CFD 2027 () [69]
+
+ Job Name = Scenario 1   Date created: Tue Dec  1 04:03:07 2026
+
+
+ *** Analysis Information 
+ Steady State is ON
+Laminar Incompressible Flow is ON 12 
+ General Scalar is ON
+
+ *** Field Variable Results Summary For Iteration 70
+
+
+  Var      Mean          at      Max          at      Min
+ Vx Vel  +7.02729e-04 135643 +1.05845e-02  74936 -3.10434e-04 cm/s
+ Vy Vel  +4.02576e-07 136049 +3.09597e-03 128664 -3.01890e-03 cm/s
+ Vz Vel  -1.29510e-07 135586 +1.90267e-03 180931 -1.68341e-03 cm/s
+ Press  +7.39241e-01   5202 +4.09157e+00 140022 -3.61251e-03 dyne/cm^2
+ Temp  +0.00000e+00  41225 +0.00000e+00  41219 +0.00000e+00 C
+ TurbK  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 cm^2/s^2
+ TurbD  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 cm^2/s^3
+ Scal1  +5.00232e-01   5205 +1.00000e+00   4837 +0.00000e+00  
+ PTotl  +7.39243e-01   5202 +4.09157e+00 140022 -3.59579e-03 dyne/cm^2
+ EVisc  +0.00000e+00  41225 +0.00000e+00  41219 +0.00000e+00 g/cm-s
+ ECond  +0.00000e+00  41225 +0.00000e+00  41219 +0.00000e+00 W/cm-K
+ Dens  +9.98200e-01  41225 +9.98200e-01  41219 +9.98200e-01 g/cm^3
+ Visc  +1.00300e-02  41225 +1.00300e-02  41219 +1.00300e-02 g/cm-s
+ Cond  +6.00000e-03  41225 +6.00000e-03  41219 +6.00000e-03 W/cm-K
+ SpecH  +4.18200e+00  41225 +4.18200e+00  41219 +4.18200e+00 J/g-K
+ Emiss  +1.00000e+00  41225 +1.00000e+00  41219 +1.00000e+00  
+ Transmiss  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00  
+ WRough  +0.00000e+00  41225 +0.00000e+00  41219 +0.00000e+00 cm
+ SpecDif  +5.00000e-06  41225 +5.00000e-06  41219 +5.00000e-06 cm^2/s
+ SeeBeck  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 V/K
+ SHGC  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 
+ Ufactor  +0.00000e+00      0 +0.00000e+00      0 +0.00000e+00 
+ GenT  +3.16228e-02  41225 +3.16228e-02  41219 +3.16228e-02 1/s
+
+
+*** Openings ***
+
+
+          *** Inlet 1 ***
+
+  Surface ID = 69
+
+  Node near Minimum X,Y,Z of opening = 139
+
+  Minimum X,Y,Z of opening = -0.050000, -0.052294, 0.002108
+
+     Mass Flow In             = 4.88588e-07 g/s
+     Volume Flow In          = 4.89469e-07 cm^3/s
+     Reynolds Number         = 0.00487126
+     Inlet Bulk Pressure     = 3.41119 dyne/cm^2
+     Inlet Bulk Temperature  = 0 C
+     Inlet Bulk Scalar       = 0
+     Inlet Mach Number       = 1.11631e-12
+
+
+          *** Inlet 2 ***
+
+  Surface ID = 76
+
+  Node near Minimum X,Y,Z of opening = 153
+
+  Minimum X,Y,Z of opening = -0.050000, 0.052733, 0.004002
+
+     Mass Flow In             = 4.88588e-07 g/s
+     Volume Flow In          = 4.89469e-07 cm^3/s
+     Reynolds Number         = 0.00487126
+     Inlet Bulk Pressure     = 3.4123 dyne/cm^2
+     Inlet Bulk Temperature  = 0 C
+     Inlet Bulk Scalar       = 1
+     Inlet Mach Number       = 1.11631e-12
+
+  Total Mass Flow In     = 9.77175e-07 g/s
+
+  Total Vol. Flow In     = 9.78938e-07 cm^3/s
+
+
+         *** Outlet 1 ***
+
+  Surface ID = 43
+
+  Node near Minimum X,Y,Z of opening = 87
+
+  Minimum X,Y,Z of opening = 0.410000, -0.004550, 0.004002
+
+     Mass Flow Out            = -2.60939e-07 g/s
+  Volume Flow Out            = -2.6141e-07 cm^3/s
+     Reynolds Number         = 0.00260159
+     Outlet Bulk Pressure    = -0 dyne/cm^2
+     Outlet Bulk Temperature = -0 C
+     Outlet Bulk Scalar      = 0.499139
+     Outlet Mach Number      = 4.59861e-13
+
+
+         *** Outlet 2 ***
+
+  Surface ID = 90
+
+  Node near Minimum X,Y,Z of opening = 119
+
+  Minimum X,Y,Z of opening = 0.410000, -0.204550, 0.004002
+
+     Mass Flow Out            = -1.35639e-07 g/s
+  Volume Flow Out            = -1.35883e-07 cm^3/s
+     Reynolds Number         = 0.00135233
+     Outlet Bulk Pressure    = -0 dyne/cm^2
+     Outlet Bulk Temperature = -0 C
+     Outlet Bulk Scalar      = 0.000255056
+     Outlet Mach Number      = 2.40039e-13
+
+
+         *** Outlet 3 ***
+
+  Surface ID = 34
+
+  Node near Minimum X,Y,Z of opening = 69
+
+  Minimum X,Y,Z of opening = 0.410000, 0.095450, 0.004002
+
+     Mass Flow Out            = -2.21729e-07 g/s
+  Volume Flow Out            = -2.22129e-07 cm^3/s
+     Reynolds Number         = 0.00221066
+     Outlet Bulk Pressure    = -0 dyne/cm^2
+     Outlet Bulk Temperature = -0 C
+     Outlet Bulk Scalar      = 0.753287
+     Outlet Mach Number      = 3.92254e-13
+
+
+         *** Outlet 4 ***
+
+  Surface ID = 25
+
+  Node near Minimum X,Y,Z of opening = 50
+
+  Minimum X,Y,Z of opening = 0.410000, 0.195450, 0.004002
+
+     Mass Flow Out            = -1.36483e-07 g/s
+  Volume Flow Out            = -1.36729e-07 cm^3/s
+     Reynolds Number         = 0.00136075
+     Outlet Bulk Pressure    = -0 dyne/cm^2
+     Outlet Bulk Temperature = -0 C
+     Outlet Bulk Scalar      = 0.999759
+     Outlet Mach Number      = 2.40267e-13
+
+
+         *** Outlet 5 ***
+
+  Surface ID = 52
+
+  Node near Minimum X,Y,Z of opening = 105
+
+  Minimum X,Y,Z of opening = 0.410000, -0.104550, 0.004002
+
+     Mass Flow Out            = -2.2148e-07 g/s
+  Volume Flow Out            = -2.2188e-07 cm^3/s
+     Reynolds Number         = 0.00220818
+     Outlet Bulk Pressure    = -0 dyne/cm^2
+     Outlet Bulk Temperature = -0 C
+     Outlet Bulk Scalar      = 0.24541
+     Outlet Mach Number      = 3.9144e-13
+
+  Total Mass Flow Out    = -9.7627e-07 g/s
+
+  Total Vol. Flow Out    = -9.78031e-07 cm^3/s
+
+
+          *** Statistics for Scal1 ***
+
+  Value Range [ ]             Percent Volume
+  0.000000 - 0.050000        28.118677
+  0.050000 - 0.100000        0.900841
+  0.100000 - 0.150000        0.561836
+  0.150000 - 0.200000        0.513613
+  0.200000 - 0.250000        2.152943
+  0.250000 - 0.300000        1.556326
+  0.300000 - 0.350000        9.558239
+  0.350000 - 0.400000        0.907822
+  0.400000 - 0.450000        4.357792
+  0.450000 - 0.500000        1.903288
+  0.500000 - 0.550000        0.949787
+  0.550000 - 0.600000        4.286312
+  0.600000 - 0.650000        0.933730
+  0.650000 - 0.700000        9.629995
+  0.700000 - 0.750000        1.462799
+  0.750000 - 0.800000        2.122246
+  0.800000 - 0.850000        0.498537
+  0.850000 - 0.900000        0.553749
+  0.900000 - 0.950000        0.894040
+  0.950000 - 1.000000        28.137428
+Mean Value = 0.500232 , Standard Deviation = 0.398983 
+
+
+
+          *** Statistics for Velocity Magnitude ***
+
+  Value Range [cm/s]             Percent Volume
+  0.000000 - 0.000529        32.938576
+  0.000529 - 0.001058        18.553447
+  0.001058 - 0.001588        18.738682
+  0.001588 - 0.002117        9.550303
+  0.002117 - 0.002646        5.543844
+  0.002646 - 0.003175        4.192468
+  0.003175 - 0.003705        2.305619
+  0.003705 - 0.004234        1.526755
+  0.004234 - 0.004763        1.402596
+  0.004763 - 0.005292        1.276787
+  0.005292 - 0.005821        1.090973
+  0.005821 - 0.006351        0.873590
+  0.006351 - 0.006880        0.711823
+  0.006880 - 0.007409        0.353079
+  0.007409 - 0.007938        0.243422
+  0.007938 - 0.008468        0.054433
+  0.008468 - 0.008997        0.254937
+  0.008997 - 0.009526        0.191424
+  0.009526 - 0.010055        0.118412
+  0.010055 - 0.010584        0.078831
+Mean Value = 0.000745 , Standard Deviation = 0.001236 
+
+
+*** Sum of Fluid Forces on Walls ***
+   ShearX, PressX =    0.0011077   -0.00058101   dynes
+   ShearY, PressY =   7.9577e-08    8.5409e-07   dynes
+   ShearZ, PressZ =   5.4297e-07   -7.8035e-07   dynes
+
+*** Analysis Statistics: 
+
+ Input:               40 seconds 
+ Analysis:          1490 seconds 
+ Output:               8 seconds 
+ Total:             1538 seconds 
+
+ Headnode process dynamic memory 516 Mbytes
+ Computenode process 0 dynamic memory 137 Mbytes
+ Computenode process 1 dynamic memory 136 Mbytes
+ Computenode process 2 dynamic memory 135 Mbytes
+ Computenode process 3 dynamic memory 138 Mbytes
+ 
